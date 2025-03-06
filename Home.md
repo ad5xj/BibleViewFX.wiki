@@ -2,7 +2,7 @@
 
 This is an non-trivial Java FX project written using NetBeans 24 and OpenJavaFX 23
 to loosely resemble the BibleDesktop application from Crosswire. Considerable liberty
-has been exercised to update code for Java 23 and OpenJavaFX 23 and to enhanse the
+has been exercised to update code for Java 23+ and OpenJavaFX 23+ and to enhanse the
 error reporting and logging using log4j and slf4j logging faciities.
 
 ### Purpose ###
@@ -30,10 +30,10 @@ The development environment requires:
 * Graphic design for project icon is welcome in .svg or .pgn format using GIMP, INKSCAPE, or similar. (no windows only formats)
 * Git, GitCola, GitKraken or similar to submit changes to repo
 * Contact the repo owner for access to contribute
-* Documentation is designed for Doxygen not JavaDoc. Although Doxygen can produce some JavaDoc output
+* Documentation is designed for Doxygen not JavaDoc. Although Doxygen can produce some JavaDoc output.
 * I will create a branch to handle possible code changes
-* Code will be reviewed by the owner before merge into the main brance
-* The crosswire libraries used must be version 2.0+
+* Code will be reviewed by the owner before merge into the main branch
+* The crosswire/jsword libraries used must be version 2.0+
 
 ### Contacts ###
 
